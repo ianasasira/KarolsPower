@@ -1,7 +1,7 @@
 # Minimal Supabase CLI config.
 # Replace with your project ref (the subdomain of your project URL), or run
 # `supabase link --project-ref <your-project-ref>` which manages this file.
-project_id = "your-project-ref"
+project_id = "tagokcwitcaicxjppgba"
 
 # The admin-write function receives our own shared-secret Bearer token instead
 # of a Supabase JWT, so the built-in JWT verification must be disabled.
